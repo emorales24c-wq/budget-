@@ -951,6 +951,7 @@ const NO_PICK=(k,side,kal)=>k==="pra"||(kal&&k==="tpm"&&side==="O")||(kal&&side=
 function bestRows(){
   const day=OPPD[BP.day]||{}, q=BP.q.trim().toLowerCase(), out=[];
   P.forEach(p=>{const s=day[p.tm];if(!s||isOut(p)||baseMin(p)<BP.minm)return;
+    {const j=INJ[p.name];if(j&&(!j.tm||j.tm===p.tm)&&(j.st==="duda"||j.st==="dudoso"))return} // con duda de lesión: no se sugiere
     if(q&&!p.name.toLowerCase().includes(q)&&!p.tm.toLowerCase().includes(q))return;
     const st=rowState(p);const c=core(p,st.xmp,s.opp,s.home,{b2b:(s.home?s.g[5]:s.g[4])?1:0});if(!c)return;
     const L=(S[p.name]||{}).l||{};
