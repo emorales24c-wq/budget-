@@ -1,7 +1,7 @@
 # budget-
-## Rutina V7 (Android)
+## Rutina V8 (Android)
 
-Libreta del gimnasio para apuntar libras y reps por serie de la Rutina V7.
+Libreta del gimnasio para apuntar libras y reps por serie de la Rutina V8.
 
 - Página: `rutina/` (la misma página corre en el navegador o dentro de la app)
 - App: `android-rutina/`, compilada por `.github/workflows/rutina-android.yml`
