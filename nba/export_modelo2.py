@@ -16,3 +16,34 @@ out = {"fecha": datetime.date.today().isoformat(), "actualizado": datetime.datet
        "players": players, "teams": teams, "sched": sched, "inj": inj}
 json.dump(out, open("nba/data/modelo2.json", "w"), ensure_ascii=False)
 print("modelo2.json:", len(players), "jugadores,", len(sched), "partidos")
+
+# Guardar proyecciones por fecha de juego para comparar después con los resultados reales
+import os
+PROY = "nba/data/modelo2_proy.json"
+hist = json.load(open(PROY)) if os.path.exists(PROY) else {}
+LG = {"orb": sum(t["orb"] for t in teams) / len(teams), "drb": sum(t["drb"] for t in teams) / len(teams),
+      "pts": sum(t["opp_pts"] for t in teams) / len(teams), "ast": sum(t["opp_ast"] for t in teams) / len(teams),
+      "tpm": sum(t["opp_tpm"] for t in teams) / len(teams)}
+T = {t["ab"]: t for t in teams}
+for g in sched:
+    day = g["d"]; rows = []
+    for tm, rv, home in ((g["away"], g["home"], False), (g["home"], g["away"], True)):
+        if tm not in T or rv not in T: continue
+        mt, ot = T[tm], T[rv]
+        hm = (1.01 ** 0.5) if home else 1 / (1.01 ** 0.5)
+        pace = (mt["pace"] * ot["pace"]) ** 0.5 / mt["pace"]
+        offadj = (1 - ot["drb"]) / LG["orb"]; defadj = (1 - ot["orb"]) / LG["drb"]
+        for p in [x for x in players if x["tm"] == tm]:
+            pr = {"pts": hm * pace * p["pts"] * ot["opp_pts"] / LG["pts"],
+                  "reb": hm * pace * p["reb"] * (0.27 * offadj + 0.73 * defadj),
+                  "ast": hm * pace * p["ast"] * ot["opp_ast"] / LG["ast"],
+                  "tpm": hm * pace * p["tpm"] * ot["opp_tpm"] / LG["tpm"]}
+            rows.append({"n": p["n"], "tm": tm, "rival": rv, "home": home,
+                         "pts": round(pr["pts"], 2), "reb": round(pr["reb"], 2), "ast": round(pr["ast"], 2),
+                         "tpm": round(pr["tpm"], 2), "pra": round(pr["pts"] + pr["reb"] + pr["ast"], 2)})
+    if rows:
+        hist.setdefault(day, {"generado": out["actualizado"], "filas": []})
+        hist[day]["filas"] = rows
+        hist[day]["generado"] = out["actualizado"]
+json.dump(hist, open(PROY, "w"), ensure_ascii=False)
+print("proyecciones guardadas por fecha:", sorted(hist.keys()))
