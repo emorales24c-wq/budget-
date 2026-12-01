@@ -513,3 +513,7 @@ with open(HTML_OUT,"w") as f: f.write(tpl.replace("__DATA__",json.dumps(data,ens
 print(f"  Mejores props: {n_new} guardados para los próximos partidos, {n_gr} calificados ahora, {len(data['pk'])} con resultado, {picks.pending(PDB)} pendientes")
 print(f"Listo ({FECHA}): {len(PROWS)} jugadores, {len(T)} equipos")
 print(" ", OUT); print(" ", HTML_OUT)
+
+# Datos del modelo 2 (dashboard web): se regeneran con cada actualización
+import subprocess as _sp, os as _os
+_sp.run(["python3", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "export_modelo2.py")], check=False)
