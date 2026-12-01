@@ -69,8 +69,12 @@ if __name__ == "__main__":
     drb_lg = np.mean([r[4] for r in D["t"]]); ast_lg = np.mean([r[6] for r in D["t"]]); pts_lg = np.mean([r[5] for r in D["t"]])
     logs = {norm(k): sorted(v, key=lambda r: r[0]) for k, v in L.items()}
     IX = {"pts":5,"reb":6,"ast":7}
+    import os
+    CACHE = "/tmp/claude-0/-home-user-budget-/d0a99350-63fe-5aee-a3c5-cee0e014777d/scratchpad/serie_rows.json"
     rows = []
     for ser, stat in SER.items():
+        if os.path.exists(CACHE): break
+        print("descargando", ser, flush=True)
         for m in settled(ser):
             title = m.get("title") or ""
             mm = re.match(r"(.+?):\s*(\d+)\+", title)
@@ -105,12 +109,18 @@ if __name__ == "__main__":
             start = datetime.datetime.strptime(m["close_time"][:19], "%Y-%m-%dT%H:%M:%S") - datetime.timedelta(hours=3)
             rows.append(dict(t=m["ticker"], stat=stat, line=line, date=date, mu=mu, p_over=p_over, start=start,
                              result=m.get("result")))
+    if os.path.exists(CACHE):
+        rows = json.load(open(CACHE))
+        for x in rows: x["start"] = datetime.datetime.fromisoformat(x["start"])
+    else:
+        json.dump([dict(x, start=x["start"].isoformat()) for x in rows], open(CACHE, "w"))
     print("mercados con modelo:", len(rows), flush=True)
     # solo se consulta precio si el modelo tiene una opinión clara (prob. de algún lado >= 55%)
     cand = [x for x in rows if max(x["p_over"], 1-x["p_over"]) >= 0.55]
     print("candidatos con precio:", len(cand), flush=True)
     res = []
-    for x in cand:
+    for i, x in enumerate(cand):
+        if i % 100 == 0: print("precio", i, "de", len(cand), flush=True)
         q = close_yes(x["t"], x["start"])
         if not q: continue
         b, a = q
