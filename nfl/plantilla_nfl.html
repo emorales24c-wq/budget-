@@ -396,7 +396,10 @@ const TRF=(tm,rv,k)=>{const a=TRD[tm],b=TRD[rv],L=LGT;if(!a||!b||!L)return 1;con
   if(pass.includes(k))f*=r(b.opass,L.opass);if(rush.includes(k))f*=r(b.orush,L.orush);f*=r(a.plays,L.plays);
   return Math.max(.8,Math.min(1.2,f))};
 // Clima: viento de 15+ mph baja el volumen de pase (≈ −5% en el total del partido, según 5,023 partidos históricos); 10–15 mph ≈ −2.5%
-function wxFac(tm){const g=NEXT.find(x=>x[3]===tm||x[4]===tm);if(!g)return 1;const w=WX[g[4]];if(!w||w.techo!=="outdoors")return 1;return w.mph>=15?.95:w.mph>=10?.975:1}
+// Pases y recepciones: viento (15+ mph −5%, 10–15 mph −2.5%) y lluvia probable (60%+ −10%). Con viento 10+ o lluvia,
+// los equipos pasaron 208 yardas contra 241 en tranquilo (−14%, 48 equipo-partido de 2026). El juego terrestre no se ajusta.
+function wxFac(tm){const g=NEXT.find(x=>x[3]===tm||x[4]===tm);if(!g)return 1;const w=WX[g[4]];if(!w||w.techo!=="outdoors")return 1;
+  let f=w.mph>=15?.95:w.mph>=10?.975:1; if(w.fuente==="RotoWire"&&w.lluvia>=60) f*=.9; return f}
 function project(p,ctxOverride){
   const o=S[p.name]||{}, snaps=hasSnaps(p), pct=snaps?expPct(p):null, uso=snaps?null:usoOf(p);
   if(isOut(p)) return {ok:false,out:true,pct,uso};
