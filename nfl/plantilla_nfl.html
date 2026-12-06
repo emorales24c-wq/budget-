@@ -305,6 +305,7 @@ const TD_K=250, TDI=[SK.indexOf("rtd"),SK.indexOf("rectd")];
 P.forEach(p=>{const lg=PRATE[p.pos];if(!p.rate||!lg)return;const n=p.snapsTot;TDI.forEach(i=>{p.rate[i]=(n*p.rate[i]+TD_K*lg[i])/(n+TD_K)})});
 const TSN=DATA.teamSnaps||{};
 const NEXT=DATA.next||[];
+const WX=DATA.wx||{};
 const OPP={}; NEXT.forEach(g=>{if(!OPP[g[3]])OPP[g[3]]={opp:g[4],home:0,g};if(!OPP[g[4]])OPP[g[4]]={opp:g[3],home:1,g}});
 const DAYS=[...new Set(NEXT.map(g=>g[1]))];
 const OPPD={}; NEXT.forEach(g=>{const d=OPPD[g[1]]||(OPPD[g[1]]={});d[g[3]]={opp:g[4],home:0,g};d[g[4]]={opp:g[3],home:1,g}});
@@ -394,6 +395,8 @@ const TRF=(tm,rv,k)=>{const a=TRD[tm],b=TRD[rv],L=LGT;if(!a||!b||!L)return 1;con
   let f=1;const pass=["att","cmp","pyd","ptd","rec","recyd","tgt"],rush=["car","ryd"];
   if(pass.includes(k))f*=r(b.opass,L.opass);if(rush.includes(k))f*=r(b.orush,L.orush);f*=r(a.plays,L.plays);
   return Math.max(.8,Math.min(1.2,f))};
+// Clima: viento de 15+ mph baja el volumen de pase (≈ −5% en el total del partido, según 5,023 partidos históricos); 10–15 mph ≈ −2.5%
+function wxFac(tm){const g=NEXT.find(x=>x[3]===tm||x[4]===tm);if(!g)return 1;const w=WX[g[4]];if(!w||w.techo!=="outdoors")return 1;return w.mph>=15?.95:w.mph>=10?.975:1}
 function project(p,ctxOverride){
   const o=S[p.name]||{}, snaps=hasSnaps(p), pct=snaps?expPct(p):null, uso=snaps?null:usoOf(p);
   if(isOut(p)) return {ok:false,out:true,pct,uso};
@@ -414,6 +417,7 @@ function project(p,ctxOverride){
     pr.att=att*fac(rival,"QB","att")*h;["cmp","pyd","ptd","int"].forEach(k=>pr[k]=att*r[k]*fac(rival,"QB",k)*h);
   }else if(p.pos!=="QB"&&QBF[p.tm]){const q=QBF[p.tm];pr.rec*=q.rec;pr.recyd*=q.recyd;pr.rectd*=q.rectd;pr.tgt*=q.tgt||1;pr.qbf=q}
   SK.forEach(k=>{if(pr[k]!=null)pr[k]*=TRF(p.tm,rival,k)});
+  if(p.pos==="QB"||p.pos==="WR"||p.pos==="TE"){const wf=wxFac(p.tm);["att","cmp","pyd","ptd","rec","recyd","tgt"].forEach(k=>{if(pr[k]!=null)pr[k]*=wf})}
   pr.rr=pr.ryd+pr.recyd;
   pr.td=1-Math.exp(-(pr.rtd+pr.rectd));
   return pr;

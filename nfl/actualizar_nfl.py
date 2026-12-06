@@ -128,6 +128,19 @@ if len(pend):
         f = lambda v: None if pd.isna(v) else float(v)
         NEXT.append([wk, g.gameday, g.gametime, g.away_team, g.home_team, f(g.spread_line), f(g.total_line)])
 
+# Clima de los próximos partidos (nfl/clima.py): viento y lluvia a la hora de salida, por equipo local
+import json as _json
+WX = {}
+_CL = os.path.join(HERE, "data", "clima.json")
+if os.path.exists(_CL):
+    _cl = _json.load(open(_CL))
+    for g in NEXT:
+        c = _cl.get(g[4])
+        if not c: continue
+        key = f"{g[1]}T{str(g[2] or '13:00')[:2]}:00"
+        if key in c["hora"]:
+            i = c["hora"].index(key)
+            WX[g[4]] = {"techo": c["techo"], "mph": round(c["viento"][i], 1), "lluvia": round(c["lluvia"][i], 2), "f": round(c["temp"][i]), "gameday": g[1]}
 # Snaps: % de snaps ofensivos por partido, y snaps del equipo por partido
 ids = pd.read_csv(os.path.join(RAW, "players.csv"), low_memory=False, usecols=["gsis_id", "pfr_id"]).dropna()
 sn = pd.read_csv(os.path.join(RAW, f"snap_counts_{SEASON}.csv"), low_memory=False)
@@ -273,7 +286,7 @@ PKCAL = picks_nfl.fit_shrink(picks_nfl.load())
 print(f"  Corrección de optimismo (con {PKCAL['n']} picks calificados): b = {PKCAL['b']}")
 data = {"fecha": FECHA, "pkcal": PKCAL, "kalshi": KALSHI, "sd": SD, "inj": INJ, "season": SEASON, "semanas": int(st.week.max()), "stats": [k for k, _ in STATS],
         "t": T, "tr": TR, "p": PL, "teamSnaps": TEAM_SNAPS,
-        "posRate": {k: [round(x / v[-1], 5) for x in v[:-1]] for k, v in TOT.items()}, "dvp": DVP, "next": NEXT, "shrink": SHRINK_GAMES}
+        "posRate": {k: [round(x / v[-1], 5) for x in v[:-1]] for k, v in TOT.items()}, "dvp": DVP, "next": NEXT, "wx": WX, "shrink": SHRINK_GAMES}
 with open(JSON_OUT, "w") as f:
     json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 with open(HTML_TPL) as f:
