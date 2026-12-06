@@ -131,6 +131,8 @@ if len(pend):
 # Clima de los próximos partidos (nfl/clima.py): viento y lluvia a la hora de salida, por equipo local
 import json as _json
 WX = {}
+_CLM = os.path.join(HERE, "data", "clima_manual.json")
+_manual = _json.load(open(_CLM)) if os.path.exists(_CLM) else {}
 _CL = os.path.join(HERE, "data", "clima.json")
 if os.path.exists(_CL):
     _cl = _json.load(open(_CL))
@@ -141,6 +143,9 @@ if os.path.exists(_CL):
         if key in c["hora"]:
             i = c["hora"].index(key)
             WX[g[4]] = {"techo": c["techo"], "mph": round(c["viento"][i], 1), "lluvia": round(c["lluvia"][i], 2), "f": round(c["temp"][i]), "gameday": g[1]}
+for _tm, _w in _manual.items():
+    if _tm.startswith("_"): continue
+    WX[_tm] = {"techo": _w["techo"], "mph": _w["mph"], "lluvia": _w.get("lluvia_prob", 0), "f": _w["f"], "gameday": _w["gameday"], "fuente": "RotoWire"}
 # Snaps: % de snaps ofensivos por partido, y snaps del equipo por partido
 ids = pd.read_csv(os.path.join(RAW, "players.csv"), low_memory=False, usecols=["gsis_id", "pfr_id"]).dropna()
 sn = pd.read_csv(os.path.join(RAW, f"snap_counts_{SEASON}.csv"), low_memory=False)
