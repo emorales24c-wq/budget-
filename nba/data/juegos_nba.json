@@ -1,0 +1,214 @@
+{
+ "pendientes": [
+  {
+   "fecha": "2026-12-13",
+   "hora": "3:00p",
+   "visita": "BOS",
+   "local": "BRK",
+   "visita_pts": 111.0,
+   "local_pts": 106.7,
+   "total": 217.7,
+   "margen_local": -4.3,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "3:30p",
+   "visita": "TOR",
+   "local": "OKC",
+   "visita_pts": 114.4,
+   "local_pts": 112.5,
+   "total": 226.8,
+   "margen_local": -1.8,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "5:00p",
+   "visita": "DET",
+   "local": "IND",
+   "visita_pts": 110.1,
+   "local_pts": 107.6,
+   "total": 217.8,
+   "margen_local": -2.4,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "6:00p",
+   "visita": "HOU",
+   "local": "CHI",
+   "visita_pts": 116.0,
+   "local_pts": 112.2,
+   "total": 228.3,
+   "margen_local": -3.8,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "7:00p",
+   "visita": "LAC",
+   "local": "SAS",
+   "visita_pts": 107.2,
+   "local_pts": 115.2,
+   "total": 222.4,
+   "margen_local": 8.1,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "9:00p",
+   "visita": "NOP",
+   "local": "SAC",
+   "visita_pts": 113.6,
+   "local_pts": 110.8,
+   "total": 224.4,
+   "margen_local": -2.8,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "7:00p",
+   "visita": "TOR",
+   "local": "CHO",
+   "visita_pts": 111.6,
+   "local_pts": 108.6,
+   "total": 220.2,
+   "margen_local": -2.9,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "7:00p",
+   "visita": "BRK",
+   "local": "DET",
+   "visita_pts": 106.3,
+   "local_pts": 110.8,
+   "total": 217.2,
+   "margen_local": 4.5,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "7:00p",
+   "visita": "PHI",
+   "local": "ORL",
+   "visita_pts": 106.1,
+   "local_pts": 109.5,
+   "total": 215.6,
+   "margen_local": 3.4,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "7:30p",
+   "visita": "WAS",
+   "local": "BOS",
+   "visita_pts": 103.9,
+   "local_pts": 107.6,
+   "total": 211.6,
+   "margen_local": 3.8,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "8:00p",
+   "visita": "MIA",
+   "local": "CHI",
+   "visita_pts": 115.4,
+   "local_pts": 113.0,
+   "total": 228.4,
+   "margen_local": -2.3,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "8:00p",
+   "visita": "MIL",
+   "local": "DAL",
+   "visita_pts": 111.9,
+   "local_pts": 115.9,
+   "total": 227.8,
+   "margen_local": 4.0,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "8:00p",
+   "visita": "GSW",
+   "local": "MEM",
+   "visita_pts": 106.0,
+   "local_pts": 108.2,
+   "total": 214.2,
+   "margen_local": 2.2,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "8:30p",
+   "visita": "NYK",
+   "local": "HOU",
+   "visita_pts": 109.8,
+   "local_pts": 114.8,
+   "total": 224.6,
+   "margen_local": 5.0,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "9:00p",
+   "visita": "ATL",
+   "local": "PHO",
+   "visita_pts": 112.0,
+   "local_pts": 107.5,
+   "total": 219.6,
+   "margen_local": -4.5,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "9:00p",
+   "visita": "MIN",
+   "local": "UTA",
+   "visita_pts": 115.8,
+   "local_pts": 110.8,
+   "total": 226.7,
+   "margen_local": -5.0,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "10:00p",
+   "visita": "NOP",
+   "local": "LAL",
+   "visita_pts": 110.2,
+   "local_pts": 113.8,
+   "total": 224.0,
+   "margen_local": 3.5,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "8:00p",
+   "visita": "SAS",
+   "local": "CLE",
+   "visita_pts": 119.6,
+   "local_pts": 109.1,
+   "total": 228.6,
+   "margen_local": -10.5,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "11:00p",
+   "visita": "DEN",
+   "local": "POR",
+   "visita_pts": 113.8,
+   "local_pts": 115.0,
+   "total": 228.8,
+   "margen_local": 1.1,
+   "gana": "LOCAL"
+  }
+ ],
+ "calificados": []
+}
