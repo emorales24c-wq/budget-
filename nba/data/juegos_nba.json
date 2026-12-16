@@ -1,28 +1,6 @@
 {
  "pendientes": [
   {
-   "fecha": "2026-12-15",
-   "hora": "8:00p",
-   "visita": "SAS",
-   "local": "CLE",
-   "visita_pts": 119.6,
-   "local_pts": 109.1,
-   "total": 228.6,
-   "margen_local": -10.5,
-   "gana": "VISITA"
-  },
-  {
-   "fecha": "2026-12-15",
-   "hora": "11:00p",
-   "visita": "DEN",
-   "local": "POR",
-   "visita_pts": 113.8,
-   "local_pts": 115.0,
-   "total": 228.8,
-   "margen_local": 1.1,
-   "gana": "LOCAL"
-  },
-  {
    "fecha": "2026-12-16",
    "hora": "7:00p",
    "visita": "WAS",
@@ -197,6 +175,138 @@
    "total": 227.4,
    "margen_local": -2.7,
    "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "7:00p",
+   "visita": "OKC",
+   "local": "CHO",
+   "visita_pts": 111.6,
+   "local_pts": 110.7,
+   "total": 222.2,
+   "margen_local": -0.9,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "7:00p",
+   "visita": "GSW",
+   "local": "TOR",
+   "visita_pts": 112.4,
+   "local_pts": 113.5,
+   "total": 226.0,
+   "margen_local": 1.1,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "7:00p",
+   "visita": "NYK",
+   "local": "WAS",
+   "visita_pts": 111.4,
+   "local_pts": 108.6,
+   "total": 220.0,
+   "margen_local": -2.8,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "7:30p",
+   "visita": "UTA",
+   "local": "BOS",
+   "visita_pts": 108.2,
+   "local_pts": 114.2,
+   "total": 222.5,
+   "margen_local": 6.0,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "7:30p",
+   "visita": "ORL",
+   "local": "BRK",
+   "visita_pts": 111.0,
+   "local_pts": 107.0,
+   "total": 218.0,
+   "margen_local": -4.0,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "7:30p",
+   "visita": "CLE",
+   "local": "DET",
+   "visita_pts": 106.0,
+   "local_pts": 112.8,
+   "total": 218.8,
+   "margen_local": 6.8,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "8:00p",
+   "visita": "HOU",
+   "local": "MEM",
+   "visita_pts": 111.4,
+   "local_pts": 109.8,
+   "total": 221.1,
+   "margen_local": -1.6,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "8:00p",
+   "visita": "LAC",
+   "local": "MIA",
+   "visita_pts": 108.6,
+   "local_pts": 114.0,
+   "total": 222.5,
+   "margen_local": 5.4,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "8:00p",
+   "visita": "PHO",
+   "local": "MIL",
+   "visita_pts": 114.8,
+   "local_pts": 112.8,
+   "total": 227.6,
+   "margen_local": -2.0,
+   "gana": "VISITA"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "8:00p",
+   "visita": "LAL",
+   "local": "MIN",
+   "visita_pts": 110.0,
+   "local_pts": 112.4,
+   "total": 222.4,
+   "margen_local": 2.5,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "8:00p",
+   "visita": "SAC",
+   "local": "NOP",
+   "visita_pts": 109.6,
+   "local_pts": 113.1,
+   "total": 222.7,
+   "margen_local": 3.5,
+   "gana": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "8:00p",
+   "visita": "CHI",
+   "local": "SAS",
+   "visita_pts": 111.2,
+   "local_pts": 114.3,
+   "total": 225.6,
+   "margen_local": 3.0,
+   "gana": "LOCAL"
   }
  ],
  "calificados": [
@@ -454,6 +564,36 @@
    "real_local": 111.0,
    "total_real": 214.0,
    "gano_modelo": true
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "8:00p",
+   "visita": "SAS",
+   "local": "CLE",
+   "visita_pts": 119.6,
+   "local_pts": 109.1,
+   "total": 228.6,
+   "margen_local": -10.5,
+   "gana": "VISITA",
+   "real_visita": 117.0,
+   "real_local": 113.0,
+   "total_real": 230.0,
+   "gano_modelo": true
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "11:00p",
+   "visita": "DEN",
+   "local": "POR",
+   "visita_pts": 113.8,
+   "local_pts": 115.0,
+   "total": 228.8,
+   "margen_local": 1.1,
+   "gana": "LOCAL",
+   "real_visita": 120.0,
+   "real_local": 111.0,
+   "total_real": 231.0,
+   "gano_modelo": false
   }
  ]
 }

@@ -1,18 +1,6 @@
 {
  "pendientes": [
   {
-   "fecha": "2026-12-14",
-   "hora": "20:15",
-   "visita": "PIT",
-   "local": "JAX",
-   "margen_modelo": 7.3,
-   "linea_local": 6.5,
-   "ventaja": 0.8,
-   "spread": null,
-   "p_local": 0.713,
-   "ml": "LOCAL"
-  },
-  {
    "fecha": "2026-12-17",
    "hora": "20:15",
    "visita": "SF",
@@ -435,6 +423,22 @@
     "ml": "W"
    },
    "marcador": "40-37"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "20:15",
+   "visita": "PIT",
+   "local": "JAX",
+   "margen_modelo": 7.3,
+   "linea_local": 6.5,
+   "ventaja": 0.8,
+   "spread": null,
+   "p_local": 0.713,
+   "ml": "LOCAL",
+   "resultado": {
+    "ml": "W"
+   },
+   "marcador": "9-27"
   }
  ]
 }
