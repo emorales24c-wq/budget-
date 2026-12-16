@@ -212,6 +212,19 @@ try:
     print(f"  Lesiones: {sum(1 for v in INJ.values() if v['st']=='out')} OUT, {sum(1 for v in INJ.values() if v['st']!='out')} en duda")
 except SystemExit:
     print("  aviso: no se pudo bajar la página de lesiones")
+# Un OUT del reporte es viejo si el jugador ya jugó después de esa fecha: se quita (no sirve un reporte desactualizado)
+import datetime as _dt
+for _n in list(INJ):
+    _v = INJ[_n]
+    if _v.get("st") != "out" or _v.get("manual") or not LOGS.get(_n): continue
+    try:
+        _rep = _dt.datetime.strptime(_v["u"], "%a, %b %d, %Y").date()
+    except ValueError:
+        continue
+    _last = max(e["d"] for e in LOGS[_n])
+    if str(_last) > _rep.isoformat():
+        print(f"  OUT descartado (ya jugó el {_last}): {_n}")
+        del INJ[_n]
 # OUT a mano: nba/data/out_manual.json = {"Jugador": "AAAA-MM-DD"} (vale hasta ese día inclusive).
 # Sirve cuando el usuario sabe de una baja antes que basketball-reference.
 MAN=os.path.join(HERE,"data","out_manual.json")
