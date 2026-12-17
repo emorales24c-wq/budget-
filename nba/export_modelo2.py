@@ -1,5 +1,6 @@
 """Exporta nba/data/modelo2.json para el modelo 2 (dashboard web). Lo lee la página desde GitHub al abrirla."""
-import json, datetime
+import json, datetime, os
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))  # rutas relativas a la raíz del repositorio
 D = json.load(open("nba/data/nba_data.json"))
 L = D["logs"]; team_of = {r[0]: r[1] for r in D["p"]}
 players = []
