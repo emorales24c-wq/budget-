@@ -191,6 +191,18 @@
    "spread": null,
    "p_local": 0.762,
    "ml": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "20:15",
+   "visita": "HOU",
+   "local": "PHI",
+   "margen_modelo": -5.71,
+   "linea_local": -6.5,
+   "ventaja": 0.79,
+   "spread": null,
+   "p_local": 0.33,
+   "ml": "VISITA"
   }
  ],
  "calificados": [
