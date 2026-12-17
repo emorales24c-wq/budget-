@@ -602,7 +602,7 @@ function outDelta(tm,rival,home){
     const base=core(p,baseX(p),rival,home,{base:true}); if(!base)return;
     const now=isOut(p)?0:(core(p,rowState(p).xmp,rival,home)||{pts:0}).pts;
     d+=now-base.pts});
-  return d;
+  return 0.5*d; // medido en la temporada: un titular ausente resta ~4 pts (no ~11); se usa la mitad del efecto calculado
 }
 function gameRes(sc){
   const pct=x=>(x*100).toFixed(1)+"%";
