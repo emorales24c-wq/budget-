@@ -377,7 +377,7 @@ const DV=DATA.dvp||{};
 const P=DATA.p.map((r,i)=>({i,name:r[0],tm:r[1],pos:r[2],g:r[3],mp:r[4],p2:r[5],a2:r[6],p3:r[7],a3:r[8],ft:r[9],fta:r[10],orb:r[11],drb:r[12],ast:r[13],stl:r[14],blk:r[15],pts:r[16],gs:r[17]||0,w:r[18]==null?1:r[18]}));
 const roleOf=p=>p.g&&p.gs/p.g>=.5?"S":"B";
 
-let S={}; const KEY="nba-proj-v1";
+let S={}; const KEY="nba-proj-v2";  // v2: las marcas manuales de versiones anteriores ya no se aplican
 try{S=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){S={}}
 // tus cambios (OUT, minutos, rival, líneas) valen solo para el día en que los hiciste: al día siguiente se borran
 (function(){const n=new Date(),d=n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0")+"-"+String(n.getDate()).padStart(2,"0");
