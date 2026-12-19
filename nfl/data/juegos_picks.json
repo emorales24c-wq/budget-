@@ -1,18 +1,6 @@
 {
  "pendientes": [
   {
-   "fecha": "2026-12-17",
-   "hora": "20:15",
-   "visita": "SF",
-   "local": "LAC",
-   "margen_modelo": -20.5,
-   "linea_local": -13.5,
-   "ventaja": -7.0,
-   "spread": "VISITA",
-   "p_local": 0.057,
-   "ml": "VISITA"
-  },
-  {
    "fecha": "2026-12-19",
    "hora": "17:00",
    "visita": "SEA",
@@ -203,6 +191,54 @@
    "spread": null,
    "p_local": 0.33,
    "ml": "VISITA"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "13:00",
+   "visita": "GB",
+   "local": "CHI",
+   "margen_modelo": 5.89,
+   "linea_local": 4.5,
+   "ventaja": 1.39,
+   "spread": null,
+   "p_local": 0.675,
+   "ml": "LOCAL"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "16:30",
+   "visita": "BUF",
+   "local": "DEN",
+   "margen_modelo": -1.5,
+   "linea_local": -2.5,
+   "ventaja": 1.0,
+   "spread": null,
+   "p_local": 0.454,
+   "ml": null
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "16:30",
+   "visita": "CIN",
+   "local": "IND",
+   "margen_modelo": -10.81,
+   "linea_local": -7.5,
+   "ventaja": -3.31,
+   "spread": "VISITA",
+   "p_local": 0.203,
+   "ml": "VISITA"
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "20:00",
+   "visita": "WAS",
+   "local": "MIN",
+   "margen_modelo": 6.39,
+   "linea_local": 6.5,
+   "ventaja": -0.11,
+   "spread": null,
+   "p_local": 0.689,
+   "ml": "LOCAL"
   }
  ],
  "calificados": [
@@ -451,6 +487,23 @@
     "ml": "W"
    },
    "marcador": "9-27"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "20:15",
+   "visita": "SF",
+   "local": "LAC",
+   "margen_modelo": -20.5,
+   "linea_local": -13.5,
+   "ventaja": -7.0,
+   "spread": "VISITA",
+   "p_local": 0.057,
+   "ml": "VISITA",
+   "resultado": {
+    "spread": "W",
+    "ml": "W"
+   },
+   "marcador": "31-21"
   }
  ]
 }
