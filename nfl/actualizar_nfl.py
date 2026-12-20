@@ -112,7 +112,11 @@ team = {a: {"pf": 0.0, "pa": 0.0, "n": 0} for a in TEAMS}
 for _, g in done.iterrows():
     for me, op, pf, pa in ((g.home_team, g.away_team, g.home_score, g.away_score), (g.away_team, g.home_team, g.away_score, g.home_score)):
         team[me]["pf"] += pf; team[me]["pa"] += pa; team[me]["n"] += 1
-T = [[a, TEAMS[a], round(v["pf"] / v["n"], 2) if v["n"] else 0, round(v["pa"] / v["n"], 2) if v["n"] else 0, v["n"]] for a, v in sorted(team.items())]
+# Intentos de pase del equipo por partido, solo con sus propias filas (un QB que cambió de equipo no cuenta en el otro)
+_qb = st[(st.season_type == "REG") & (st.position == "QB")]
+_att = _qb.groupby(["team", "week"]).attempts.sum().groupby(level=0).sum()
+T = [[a, TEAMS[a], round(v["pf"] / v["n"], 2) if v["n"] else 0, round(v["pa"] / v["n"], 2) if v["n"] else 0, v["n"],
+      round(float(_att.get(a, 0)) / v["n"], 2) if v["n"] else 0] for a, v in sorted(team.items())]
 
 # Próxima semana: partidos sin marcador
 pend = games[games.home_score.isna()]

@@ -287,7 +287,7 @@ const COLS={QB:["cmp","att","pyd","ptd","int","ryd"],RB:["car","ryd","rtd","tgt"
 const PROPS={QB:["pyd","cmp","att","ptd","int","ryd"],RB:["ryd","car","rec","recyd","rr"],WR:["recyd","rec","tgt"],TE:["recyd","rec","tgt"]};
 const CV={cmp:.18,att:.15,pyd:.22,car:.30,ryd:.45,tgt:.35,rec:.40,recyd:.55,rr:.40};
 const POISSON={ptd:1,int:1,rtd:1,rectd:1};
-const TEAMS={}; DATA.t.forEach(t=>TEAMS[t[0]]={ab:t[0],name:t[1],pf:t[2],pa:t[3],n:t[4]});
+const TEAMS={}; DATA.t.forEach(t=>TEAMS[t[0]]={ab:t[0],name:t[1],pf:t[2],pa:t[3],n:t[4],att:t[5]||0});
 const TL=Object.values(TEAMS).sort((a,b)=>a.name.localeCompare(b.name));
 const played=TL.filter(t=>t.n);
 const LGPTS=played.reduce((s,t)=>s+t.pf,0)/played.length;
@@ -376,7 +376,8 @@ function computeQB(){
   P.forEach(p=>{if(p.pos!=="QB")return;(by[p.tm]||(by[p.tm]=[])).push(p)});
   Object.entries(by).forEach(([tm,qs])=>{
     const tot={att:0,cmp:0,pyd:0,ptd:0};qs.forEach(q=>{const x=qbTot(q);for(const k in tot)tot[k]+=x[k]});
-    const n=(TEAMS[tm]&&TEAMS[tm].n)||Math.max(...qs.map(q=>q.g));TEAMATT[tm]=n?tot.att/n:0;
+    // intentos del equipo por partido (de sus propias filas); si falta, se usa el total de sus QB como antes
+    const n=(TEAMS[tm]&&TEAMS[tm].n)||Math.max(...qs.map(q=>q.g));TEAMATT[tm]=(TEAMS[tm]&&TEAMS[tm].att)||(n?tot.att/n:0);
     if(!tot.att)return;
     const norm={cmp:tot.cmp/tot.att,pyd:tot.pyd/tot.att,ptd:tot.ptd/tot.att};
     const act=qs.filter(q=>!isOut(q)&&hasSnaps(q)&&expPct(q)>0);const w=act.reduce((s,q)=>s+expPct(q),0);if(!w)return;
