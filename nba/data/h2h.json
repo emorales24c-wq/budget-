@@ -1,0 +1,287 @@
+[
+ {
+  "fecha": "2026-12-25",
+  "visita": "SAS",
+  "local": "NYK",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-25",
+  "visita": "MIA",
+  "local": "BOS",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-25",
+  "visita": "PHI",
+  "local": "LAL",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-25",
+  "visita": "OKC",
+  "local": "MIN",
+  "h2h": [
+   {
+    "fecha": "2026-11-25",
+    "OKC": 106.0,
+    "MIN": 113.0,
+    "ganador": "MIN"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-25",
+  "visita": "DEN",
+  "local": "GSW",
+  "h2h": [
+   {
+    "fecha": "2026-12-10",
+    "DEN": 117.0,
+    "GSW": 142.0,
+    "ganador": "GSW"
+   },
+   {
+    "fecha": "2026-10-26",
+    "DEN": 114.0,
+    "GSW": 134.0,
+    "ganador": "GSW"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "POR",
+  "local": "WAS",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "CHO",
+  "local": "ATL",
+  "h2h": [
+   {
+    "fecha": "2026-11-20",
+    "CHO": 97.0,
+    "ATL": 113.0,
+    "ganador": "ATL"
+   },
+   {
+    "fecha": "2026-10-23",
+    "CHO": 81.0,
+    "ATL": 128.0,
+    "ganador": "ATL"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "IND",
+  "local": "UTA",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "NOP",
+  "local": "BRK",
+  "h2h": [
+   {
+    "fecha": "2026-12-10",
+    "NOP": 116.0,
+    "BRK": 121.0,
+    "ganador": "BRK"
+   },
+   {
+    "fecha": "2026-11-11",
+    "NOP": 111.0,
+    "BRK": 145.0,
+    "ganador": "BRK"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "TOR",
+  "local": "ORL",
+  "h2h": [
+   {
+    "fecha": "2026-10-30",
+    "TOR": 114.0,
+    "ORL": 121.0,
+    "ganador": "ORL"
+   },
+   {
+    "fecha": "2026-10-28",
+    "TOR": 129.0,
+    "ORL": 99.0,
+    "ganador": "TOR"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "DET",
+  "local": "CHI",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "PHO",
+  "local": "DAL",
+  "h2h": [
+   {
+    "fecha": "2026-11-27",
+    "PHO": 109.0,
+    "DAL": 113.0,
+    "ganador": "DAL"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "visita": "MEM",
+  "local": "LAC",
+  "h2h": [
+   {
+    "fecha": "2026-11-25",
+    "MEM": 115.0,
+    "LAC": 97.0,
+    "ganador": "MEM"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "OKC",
+  "local": "HOU",
+  "h2h": [
+   {
+    "fecha": "2026-10-31",
+    "OKC": 98.0,
+    "HOU": 119.0,
+    "ganador": "HOU"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "WAS",
+  "local": "CLE",
+  "h2h": [
+   {
+    "fecha": "2026-12-23",
+    "WAS": 112.0,
+    "CLE": 125.0,
+    "ganador": "CLE"
+   },
+   {
+    "fecha": "2026-10-28",
+    "WAS": 111.0,
+    "CLE": 121.0,
+    "ganador": "CLE"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "CHO",
+  "local": "MIA",
+  "h2h": [
+   {
+    "fecha": "2026-10-24",
+    "CHO": 115.0,
+    "MIA": 110.0,
+    "ganador": "CHO"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "BRK",
+  "local": "NYK",
+  "h2h": [
+   {
+    "fecha": "2026-11-02",
+    "BRK": 90.0,
+    "NYK": 103.0,
+    "ganador": "NYK"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "MIL",
+  "local": "ORL",
+  "h2h": [
+   {
+    "fecha": "2026-11-13",
+    "MIL": 99.0,
+    "ORL": 107.0,
+    "ganador": "ORL"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "UTA",
+  "local": "SAC",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "POR",
+  "local": "DET",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "ATL",
+  "local": "SAS",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "IND",
+  "local": "DEN",
+  "h2h": [
+   {
+    "fecha": "2026-11-07",
+    "IND": 102.0,
+    "DEN": 114.0,
+    "ganador": "DEN"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "MIN",
+  "local": "GSW",
+  "h2h": [
+   {
+    "fecha": "2026-10-28",
+    "MIN": 114.0,
+    "GSW": 119.0,
+    "ganador": "GSW"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "PHI",
+  "local": "LAC",
+  "h2h": []
+ },
+ {
+  "fecha": "2026-12-27",
+  "visita": "MEM",
+  "local": "LAL",
+  "h2h": [
+   {
+    "fecha": "2026-11-29",
+    "MEM": 95.0,
+    "LAL": 103.0,
+    "ganador": "LAL"
+   }
+  ]
+ }
+]

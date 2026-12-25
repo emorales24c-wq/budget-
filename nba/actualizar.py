@@ -530,3 +530,4 @@ print(" ", OUT); print(" ", HTML_OUT)
 # Datos del modelo 2 (dashboard web): se regeneran con cada actualización
 import subprocess as _sp, os as _os
 _sp.run(["python3", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "export_modelo2.py")], check=False)
+_sp.run(["python3", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "h2h.py")], check=False)
