@@ -82,7 +82,11 @@ def num(v):
     return float(v.replace("%",""))/100 if v.endswith("%") else float(v)
 
 def read_per_game(path):
-    pg=pd.read_html(path)[0]
+    # basketball-reference mete las tablas dentro de comentarios HTML: se quitan para poder leerlas
+    from io import StringIO
+    txt=open(path,encoding="utf8",errors="ignore").read().replace("<!--","").replace("-->","")
+    try: pg=pd.read_html(StringIO(txt),attrs={"id":"per_game_stats"})[0]
+    except ValueError: pg=pd.read_html(StringIO(txt))[0]
     pg=pg[pg.Rk.astype(str)!="Rk"]
     pg=pg[pg.Player.astype(str)!="League Average"]
     return pg.drop(columns=["Awards"],errors="ignore")
