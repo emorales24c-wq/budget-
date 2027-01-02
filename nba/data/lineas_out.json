@@ -1,0 +1,65 @@
+[
+ {
+  "name": "Aaron Nesmith",
+  "k": "pr",
+  "side": "O",
+  "line": 18.5,
+  "tm": "IND",
+  "mean": 15.29,
+  "prob": 40.8
+ },
+ {
+  "name": "Naz Reid",
+  "k": "pr",
+  "side": "O",
+  "line": 25,
+  "tm": "CHO",
+  "mean": 26.08,
+  "prob": 51.6
+ },
+ {
+  "name": "Khaman Maluach",
+  "k": "pts",
+  "side": "U",
+  "line": 7.5,
+  "tm": "PHO",
+  "mean": 7.12,
+  "prob": 52.3
+ },
+ {
+  "name": "Jalen Green",
+  "k": "reb",
+  "side": "U",
+  "line": 3.5,
+  "tm": "NOP",
+  "mean": 2.68,
+  "prob": 58.6
+ },
+ {
+  "name": "Trevon Brazile",
+  "k": "pts",
+  "side": "U",
+  "line": 7.5,
+  "tm": "DEN",
+  "mean": 6.32,
+  "prob": 55.3
+ },
+ {
+  "name": "Morez Johnson Jr.",
+  "k": "pts",
+  "side": "U",
+  "line": 11.5,
+  "tm": "DAL",
+  "mean": 8.01,
+  "prob": 63
+ },
+ {
+  "name": "James Harden",
+  "k": "ast",
+  "side": "U",
+  "line": 6.5,
+  "tm": "CLE",
+  "mean": 5.12,
+  "prob": 61.6
+ }
+]
