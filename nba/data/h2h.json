@@ -1,0 +1,228 @@
+[
+ {
+  "fecha": "2027-01-02",
+  "visita": "CLE",
+  "local": "CHO",
+  "h2h": [
+   {
+    "fecha": "2026-11-09",
+    "CLE": 112.0,
+    "CHO": 124.0,
+    "ganador": "CHO"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "NYK",
+  "local": "DEN",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "MIN",
+  "local": "IND",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "MIA",
+  "local": "NOP",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "DAL",
+  "local": "ATL",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "LAL",
+  "local": "CHI",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "UTA",
+  "local": "OKC",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "BRK",
+  "local": "GSW",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "SAC",
+  "local": "PHO",
+  "h2h": [
+   {
+    "fecha": "2026-12-02",
+    "SAC": 101.0,
+    "PHO": 116.0,
+    "ganador": "PHO"
+   },
+   {
+    "fecha": "2026-11-18",
+    "SAC": 107.0,
+    "PHO": 128.0,
+    "ganador": "PHO"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "visita": "BOS",
+  "local": "POR",
+  "h2h": [
+   {
+    "fecha": "2026-12-23",
+    "BOS": 107.0,
+    "POR": 104.0,
+    "ganador": "BOS"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "DET",
+  "local": "DEN",
+  "h2h": [
+   {
+    "fecha": "2026-11-30",
+    "DET": 112.0,
+    "DEN": 99.0,
+    "ganador": "DET"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "CHO",
+  "local": "MIL",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "MEM",
+  "local": "ORL",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "CLE",
+  "local": "HOU",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "SAS",
+  "local": "MIN",
+  "h2h": [
+   {
+    "fecha": "2026-10-31",
+    "SAS": 121.0,
+    "MIN": 111.0,
+    "ganador": "SAS"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "LAL",
+  "local": "TOR",
+  "h2h": [
+   {
+    "fecha": "2026-11-01",
+    "LAL": 131.0,
+    "TOR": 125.0,
+    "ganador": "LAL"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "LAC",
+  "local": "WAS",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-03",
+  "visita": "SAC",
+  "local": "OKC",
+  "h2h": [
+   {
+    "fecha": "2026-12-16",
+    "SAC": 102.0,
+    "OKC": 113.0,
+    "ganador": "OKC"
+   },
+   {
+    "fecha": "2026-11-15",
+    "SAC": 103.0,
+    "OKC": 125.0,
+    "ganador": "OKC"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-04",
+  "visita": "CHI",
+  "local": "IND",
+  "h2h": [
+   {
+    "fecha": "2026-11-28",
+    "CHI": 108.0,
+    "IND": 107.0,
+    "ganador": "CHI"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-04",
+  "visita": "ATL",
+  "local": "PHI",
+  "h2h": [
+   {
+    "fecha": "2026-12-04",
+    "ATL": 107.0,
+    "PHI": 98.0,
+    "ganador": "ATL"
+   }
+  ]
+ },
+ {
+  "fecha": "2027-01-04",
+  "visita": "DAL",
+  "local": "NOP",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-04",
+  "visita": "BOS",
+  "local": "PHO",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-04",
+  "visita": "BRK",
+  "local": "UTA",
+  "h2h": []
+ },
+ {
+  "fecha": "2027-01-04",
+  "visita": "NYK",
+  "local": "POR",
+  "h2h": [
+   {
+    "fecha": "2026-11-21",
+    "NYK": 97.0,
+    "POR": 96.0,
+    "ganador": "NYK"
+   }
+  ]
+ }
+]

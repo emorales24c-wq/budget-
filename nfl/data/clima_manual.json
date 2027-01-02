@@ -1,0 +1,5 @@
+{"_nota": "Valores de RotoWire (captura del 6-dic). Tienen prioridad sobre Open-Meteo para estos estadios.",
+ "PIT": {"techo": "outdoors", "mph": 16.0, "lluvia_prob": 80, "f": 57, "gameday": "2026-12-06"},
+ "TEN": {"techo": "outdoors", "mph": 15.0, "lluvia_prob": 95, "f": 69, "gameday": "2026-12-06"},
+ "CHI": {"techo": "outdoors", "mph": 12.0, "lluvia_prob": 94, "f": 50, "gameday": "2026-12-06"},
+ "CLE": {"techo": "outdoors", "mph": 17.0, "lluvia_prob": 60, "f": 58, "gameday": "2026-12-06"}}
